@@ -1,0 +1,5 @@
+DetectorMovimeinto - abrir esta carpeta en Android Studio y esperar el Gradle Sync.
+1) API: cd servidor-api ; npm install ; npm start   (puerto 8080)
+2) Correr la app en el emulador (usa 10.0.2.2 para llegar a localhost de la PC).
+   Con telefono fisico cambia BASE_URL en network/RetrofitClient.kt por la IP de tu PC.
+3) Probar: boton "Simular golpe", o mover el telefono / sensores virtuales del emulador.
